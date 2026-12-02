@@ -1,0 +1,1 @@
+Place a sample, shareable, text-based insurance policy PDF in this folder if you want to keep a local copy. Do not upload personal or restricted documents to GitHub. The app accepts the PDF through its upload control; it does not automatically read files from this folder.
